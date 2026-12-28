@@ -83,7 +83,7 @@ const SCENES=[
  t=>{const{x,z,s}=A.sunday,g=sm(0,.9,since),n=[13,17,20,23,27];box(x,z-15*s,27*s,9*s,2.2*g,WHITE);for(let i=0;i<9;i++){const y=(6+4.5*Math.abs(Math.sin(t*1.7+i*.8)*Math.cos(t*.9+i*1.9)))*g;box(x+(i-4)*3*s,z-19*s,Math.max(1,3*s),Math.max(1.6,2.5*s),y+2,PC[[0,5,1,3,2,3,1,5,0][i]],.55)}
   post(x+Math.sin(t*.8)*5*s,z-13*s,s>.8?1.9:1.3,6.5*g,HOT,.3);let i=0;n.forEach((c,r)=>{for(let k=0;k<c;k++,i++){const an=Math.PI*(.06+.88*(k+.5)/c),q=(9+r*4.6)*s*1.02,w=Math.max(0,Math.sin(an*2+r*.35-t*2.4))**5;post(x+Math.cos(an)*q*1.12,z-11*s+Math.sin(an)*q,s>.8?1.75:1.05,(2.4+r*.55+w*4.4)*g,col(folk[i],i),.08+w*.35)}})},
  ()=>{const m=ideaMask||A.ask;stamp(m,.9+m.k*.85,ideaMask?SUNNY:WHITE,ideaMask?.12:0)},
- t=>{const{x,z,s}=A.partners;[[2,11,HOT],[2,8,SUNNY],[3,5,PC[3]]].forEach(([n,y,c],r)=>{for(let i=0;i<n;i++){const o=lift===r,b=Math.sin(t*1.5+i*1.3+r)*.35;box(x+(i-(n-1)/2)*13*s,z+(r-1)*14*s,9.6*s,9*s,(y*.8+b+(o?4:0))*sm(r*.15,.8+r*.15,since),c,o?.35:0)}})},
+ t=>{const{x,z,s}=A.partners;[[1,14,HOT],[3,8,SUNNY],[4,5,PC[3]]].forEach(([n,y,c],r)=>{for(let i=0;i<n;i++){const o=lift===r,b=Math.sin(t*1.5+i*1.3+r)*.35;box(x+(i-(n-1)/2)*13*s,z+(r-1)*14*s,9.6*s,9*s,(y*.8+b+(o?4:0))*sm(r*.15,.8+r*.15,since),c,o?.35:0)}})},
  t=>{stamp(A.q,5+Math.sin(t*1.4)*.6,WHITE);const m=A.dot,y=6.2+Math.sin(t*2.8)*1.7;stamp(m,y,HOT,.55)},
  t=>{stamp(A.big.m,5,WHITE);for(const l of A.big.loops)wake(pulse(l,t*1.1,5,HOT),t)}]
 const mixc=(a,b,t)=>[mix(a[0],b[0],t),mix(a[1],b[1],t),mix(a[2],b[2],t)]
