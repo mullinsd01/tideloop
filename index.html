@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tideloop, Sydney’s 48-hour student hackathon</title>
+<meta name="description" content="A free 48-hour hackathon for 100 university students, planned for Sydney in 2027. Find a team on Friday, build all Saturday, demo live on Sunday.">
+<link rel="canonical" href="https://jointideloop.com/">
+<meta property="og:url" content="https://jointideloop.com/"><meta property="og:type" content="website"><meta property="og:site_name" content="Tideloop">
+<meta property="og:title" content="Tideloop, Sydney’s 48-hour student hackathon"><meta property="og:description" content="A free 48-hour hackathon for 100 university students, planned for Sydney in 2027. Find a team on Friday, build all Saturday, demo live on Sunday.">
+<meta property="og:image" content="https://jointideloop.com/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The word Tideloop rising out of a table of blue pins">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#080b22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b34ff'/%3E%3Cpath d='M16 16c3-5 5-6 7-6a6 6 0 0 1 0 12c-2 0-4-1-7-6s-5-6-7-6a6 6 0 0 0 0 12c2 0 4-1 7-6z' stroke='%23fff' stroke-width='3.400' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="type/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#friday">Skip to the weekend</a>
+<canvas id="table" aria-hidden="true"></canvas>
+<header>
+<a href="#top" id="mark" aria-label="Tideloop, back to the top"><svg viewBox="0 0 48 26" aria-hidden="true"><path d="M24 13c5-8 8-9.500 11.500-9.500a9.500 9.500 0 0 1 0 19C32 22.500 29 21 24 13S16 3.500 12.500 3.500a9.500 9.500 0 0 0 0 19C16 22.500 19 21 24 13z"/></svg></a>
+<p id="clock" aria-hidden="true">48:00</p>
+<nav aria-label="Main"><a href="#friday">The weekend</a><a href="#partners">Partners</a><a href="#faq">Questions</a></nav>
+<button class="btn hot top" data-role="attend">Apply</button>
+<div id="ticks" aria-hidden="true"></div>
+</header>
+<main>
+<section id="top"><h1>Tideloop</h1><div class="plate hero"><p class="lead">Sydney’s 48-hour student hackathon</p><p>We’re planning it for 2027. A hundred uni students, free to get in, one long weekend.</p><button class="btn hot" data-role="attend">Apply to attend</button></div></section>
+<section id="friday"><div class="plate"><h2>Friday<br>Find your team</h2><p>Bring a problem you’ve been thinking about or join someone else’s project. Decide what you can prove in a weekend.</p></div></section>
+<section id="saturday" class="r"><div class="plate"><h2>Saturday<br>Build and test</h2><p>Wire up a sensor, train a model or make an app. Let someone try it while you still have time to make changes.</p></div></section>
+<section id="sunday"><div class="plate"><h2>Sunday<br>Demo live</h2><p>Show the room what works. Walk us through a decision that changed your project and what you’d try next.</p></div></section>
+<section id="idea"><div class="plate say"><label for="say">What would you build?</label><input id="say" maxlength="30" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Type your idea"><button class="btn hot" data-role="attend" id="use">Apply with this idea</button></div></section>
+<section id="partners"><div class="plate wide"><h2>Become a founding partner</h2><p>Help keep entry free. Host a founder roundtable, bring a challenge for teams to tackle or support Sunday’s demos.</p><ul>
+<li data-k="0"><b>Founding</b><i>A$5,000</i><span>Host a 20-minute founder roundtable, give a five-minute welcome and lead the logos. Two places.</span></li>
+<li data-k="1"><b>Challenge</b><i>A$3,750</i><span>Set one optional challenge, brief it in three minutes and mentor for 45. Two places.</span></li>
+<li data-k="2"><b>Community</b><i>A$2,500</i><span>Back meals, accessibility support or demo-day costs. Three places.</span></li></ul>
+<p>Got a venue or equipment to lend? We’d love that too.</p><p class="go"><a class="btn hot" href="mailto:hellotideloop@gmail.com?subject=Partnering%20with%20Tideloop">Talk about partnering</a><a class="btn" href="https://tideloop-sydney.freeraisin128.chatgpt.site/Tideloop-Partners-2027.pdf" target="_blank" rel="noopener">Read the prospectus</a></p><p class="fine">Proposed cash contributions in Australian dollars. A final agreement confirms the details before any invoice.</p></div></section>
+<section id="faq" class="r"><div class="plate wide"><h2>Before you jump in</h2>
+<details><summary>When and where is it?</summary><p>Friday to Sunday, in Sydney, in 2027. We’ll announce the dates and venue before asking you to confirm you’re coming.</p></details>
+<details><summary>Who can apply?</summary><p>University students from any discipline, including first-time hackers. Teams need people who can research, design, build and test.</p></details>
+<details><summary>Can I come on my own?</summary><p>Yes. We’ll set aside time on Friday to meet other students and form teams.</p></details>
+<details><summary>What does it cost?</summary><p>We plan to make entry free for all selected students.</p></details>
+<details><summary>Does applying lock in a place?</summary><p>No. We’re planning for 100 students. We’ll review applications and contact you by email. You can confirm once dates are set.</p></details>
+<details><summary>Can I help run it?</summary><p>We’re putting together a student team to work on partnerships, logistics and participant support.</p><p><button class="btn" data-role="organise">Join the organising team</button></p></details></div></section>
+<section id="end"><div class="plate last"><button class="btn hot big" data-role="attend">Get in</button><a href="mailto:hellotideloop@gmail.com">hellotideloop@gmail.com</a></div></section>
+</main>
+<dialog id="form" aria-labelledby="ft"><form><button type="button" id="x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button><h2 id="ft">Apply to attend</h2><p>Dates and venue are still to come. Apply now and confirm later.</p>
+<fieldset><legend>Pick your pin. It joins the other 99 on the table</legend><div id="pins"></div></fieldset>
+<div class="two"><label>Full name<input name="Name" autocomplete="name" required></label><label>Email<input name="Email" type="email" autocomplete="email" required></label><label>University<input name="University" required></label><label>Team<select name="Team"><option>Help me find a team</option><option>I have teammates</option><option>Undecided</option></select></label></div>
+<label>What would you like to build or learn?<textarea name="Idea" rows="3" placeholder="A couple of sentences is plenty."></textarea></label>
+<p class="go"><button class="btn hot">Send my application</button></p><p class="fine" id="fnote" role="status">This opens your email with your answers filled in, addressed to us. This page doesn’t store them.</p></form></dialog>
+<script type="module" src="table.js"></script>
+</body>
+</html>
